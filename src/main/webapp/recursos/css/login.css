@@ -1,0 +1,191 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+    background: linear-gradient(135deg, #1e3c72 0%, #2a5298 100%);
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: #fff;
+}
+
+/* ===== ACCESIBILIDAD 1: ALTO CONTRASTE ===== */
+body.high-contrast {
+    background: #000 !important;
+}
+body.high-contrast .login-container {
+    background: #ffff00 !important;
+    color: #000 !important;
+    border: 3px solid #000 !important;
+}
+body.high-contrast h1,
+body.high-contrast label,
+body.high-contrast p { color: #000 !important; }
+body.high-contrast input {
+    background: #fff !important;
+    color: #000 !important;
+    border: 2px solid #000 !important;
+}
+body.high-contrast .btn-login {
+    background: #000 !important;
+    color: #ffff00 !important;
+}
+
+/* ===== ACCESIBILIDAD 2: TAMAÑO DE TEXTO ===== */
+body.text-large h1 { font-size: 2.5rem !important; }
+body.text-large label { font-size: 1.1rem !important; }
+body.text-large input { font-size: 1.2rem !important; }
+body.text-large .btn-login { font-size: 1.3rem !important; }
+
+/* ===== BARRA DE ACCESIBILIDAD ===== */
+.accessibility-bar {
+    position: fixed;
+    top: 0;
+    width: 100%;
+    background: rgba(0,0,0,0.7);
+    padding: 8px;
+    text-align: center;
+    z-index: 100;
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+}
+
+.btn-access {
+    background: #f1c40f;
+    color: #000;
+    border: none;
+    padding: 6px 14px;
+    border-radius: 5px;
+    font-weight: bold;
+    cursor: pointer;
+    font-size: 0.8rem;
+    transition: 0.2s;
+}
+
+.btn-access:hover { background: #fff; }
+.btn-access:focus { outline: 3px solid #fff; outline-offset: 2px; }
+
+/* ===== AUDIO CONTROL ===== */
+.audio-control {
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+    z-index: 100;
+}
+
+.audio-control button {
+    background: rgba(255,255,255,0.15);
+    color: #fff;
+    border: 1px solid rgba(255,255,255,0.4);
+    padding: 8px 16px;
+    border-radius: 20px;
+    cursor: pointer;
+    font-size: 0.85rem;
+    transition: 0.2s;
+}
+
+.audio-control button:hover { background: rgba(255,255,255,0.3); }
+.audio-control button:focus { outline: 3px solid #f1c40f; }
+
+/* ===== FORMULARIO ===== */
+.login-container {
+    background: rgba(255,255,255,0.1);
+    backdrop-filter: blur(10px);
+    padding: 40px;
+    border-radius: 15px;
+    box-shadow: 0 8px 32px rgba(0,0,0,0.3);
+    border: 1px solid rgba(255,255,255,0.2);
+    width: 400px;
+    text-align: center;
+    margin-top: 50px;
+}
+
+h1 {
+    font-size: 2rem;
+    margin-bottom: 10px;
+    color: #4facfe;
+    text-shadow: 2px 2px 4px rgba(0,0,0,0.5);
+}
+
+p.subtitle {
+    font-size: 0.9rem;
+    color: #e0e0e0;
+    margin-bottom: 30px;
+}
+
+.form-group {
+    margin-bottom: 20px;
+    text-align: left;
+}
+
+label {
+    display: block;
+    font-size: 0.85rem;
+    margin-bottom: 5px;
+    color: #00f2fe;
+    font-weight: 600;
+}
+
+input[type="text"],
+input[type="password"] {
+    width: 100%;
+    padding: 12px;
+    border: none;
+    border-radius: 8px;
+    background: rgba(255,255,255,0.2);
+    color: #fff;
+    font-size: 1rem;
+    outline: none;
+    transition: 0.3s ease;
+}
+
+input[type="text"]:focus,
+input[type="password"]:focus {
+    background: rgba(255,255,255,0.3);
+    box-shadow: 0 0 10px #00f2fe;
+    outline: 3px solid #00f2fe;
+}
+
+.btn-login {
+    width: 100%;
+    padding: 14px;
+    background: linear-gradient(to right, #00f2fe 0%, #4facfe 100%);
+    border: none;
+    border-radius: 8px;
+    color: #1e3c72;
+    font-size: 1.1rem;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s ease;
+    box-shadow: 0 4px 15px rgba(0,242,254,0.4);
+    margin-top: 10px;
+}
+
+.btn-login:hover { transform: translateY(-2px); box-shadow: 0 6px 20px rgba(0,242,254,0.6); }
+.btn-login:focus { outline: 3px solid #fff; outline-offset: 3px; }
+
+.error-msg {
+    background: rgba(244,67,54,0.2);
+    border: 1px solid #f44336;
+    color: #ff9494;
+    padding: 10px;
+    border-radius: 5px;
+    margin-bottom: 20px;
+    font-size: 0.85rem;
+}
+
+.success-msg {
+    background: rgba(46,204,113,0.2);
+    border: 1px solid #2ecc71;
+    color: #2ecc71;
+    padding: 10px;
+    border-radius: 5px;
+    margin-bottom: 20px;
+    font-size: 0.85rem;
+}
